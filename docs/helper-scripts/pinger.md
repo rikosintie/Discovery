@@ -111,10 +111,20 @@ options:
 
     OS is Linux, sending 1 echo request per host
     IP addresses have been randomized
-    Number of Subnets: 3
-    90 hosts to ping at 20/s (~4s of launches)
+    ICMP non-responders will be TCP-probed on port(s) 9100
+    1142 hosts to ping at 20/s (~57s of launches)
+    Number of Subnets: 5
 
-    Pinging 30 hosts in 192.168.10.96/27
+    1. 192.168.10.253/25 - 126 hosts
+    2. 192.168.1.1/24 - 254 hosts
+    3. 10.1.20.1/24 - 254 hosts
+    4. 10.1.30.1/24 - 254 hosts
+    5. 10.1.40.1/24 - 254 hosts
+
+    Pinging 126 hosts in 192.168.10.128/25
+    39 addresses pinged, 87 to go!
+    78 addresses pinged, 48 to go!
+    116 addresses pinged, 10 to go!
     ```
 
 === "macOS"
