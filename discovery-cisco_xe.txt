@@ -13,12 +13,18 @@ show version | i MAC Address|Status|interfaces
 show version | i Next reboot|Smart License
 show version | i ID
 show inventory oid
+show switch
+show boot
 show archive config differences
 show errdisable recovery | i Enabled|Timer interval
+show interfaces status err-disabled
 show environment all
 show vlan brief
+show vtp status
+show ip interface brief
 show ip route 0.0.0.0
 show ip route
+show ip route vrf Mgmt-vrf
 show ipv6 route
 show ip route eigrp
 show ip route ospf
@@ -30,6 +36,8 @@ show ip eigrp neighbors detail
 show interfaces status
 show interface status | i connected
 show interface description
+show interfaces counters errors
+show storm-control
 show etherchannel summary
 show etherchannel port
 show interfaces transceiver detail
@@ -44,23 +52,32 @@ show spanning-tree inconsistentports
 show spanning-tree blockedports
 show spanning-tree summary
 show spanning-tree bridge detail
+show spanning-tree detail | i VLAN|occurr|from
 show lacp neighbor
 show lacp sys-id
 show interfaces trunk
 show ip ssh
 show snmp
 show snmp contact
-show inventory oid
 show proc cpu sorted 5sec | e 0.00
 show ip ports all
 show ip arp
 show mac address-table | ex Po|ffff.ffff.ffff
+show mac address-table count
+show ip dhcp snooping
 show ip dhcp snooping binding
 show ip dhcp snooping statistic
+show ip dhcp snooping database
+show ip arp inspection
+show ip arp inspection interfaces
+show ip arp inspection log
+show access-lists
 show port-security
 show port-security address
+show event manager policy registered
+show logging | i SW_DAI|DHCP_SNOOP|STORM|PSECURE|ERR_DISABLE|BPDU|UPDOWN
 show power inline
-show power inline g1/0/1 det | i Powered
+show power inline g1/0/1 det | i powered
 show power inline g1/0/2 det | i powered
 show power inline g1/0/3 det | i powered
 show power inline g1/0/4 det | i powered
